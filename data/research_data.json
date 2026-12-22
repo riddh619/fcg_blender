@@ -1,0 +1,130 @@
+{
+  "mode_id": "research",
+  "mode_label": "MODE A - RESEARCH DATA",
+  "data_source": "Paper Results (Episode 499) - Actual Reported Values",
+  "is_simulated": false,
+  "reference_paper": {
+    "title": "RL-Driven Retail Waste Management: A Multi-Objective Optimization Framework for Sustainable Inventory Control and Carbon Reduction",
+    "authors": [
+      "Meghna Nigam",
+      "Lithu Mathew",
+      "Rahul Maity",
+      "Anju Pathrose"
+    ],
+    "episode": 499,
+    "figure_reference": "Figure 3 (page 4): Product Status - Episode 499"
+  },
+  "normalization": {
+    "stock_max": 15.0,
+    "stock_unit": "units",
+    "expiry_max": 14.0,
+    "expiry_unit": "days",
+    "waste_max": 10.0,
+    "waste_unit": "units",
+    "note": "Configurable normalization maxima. Stock_max=15.0 gives headroom above max reported stock (12.80). Expiry_max=14.0 days is reserved for future/demo expiry measurements (unavailable in Mode A). Waste_max=10.0 yields 0.0 for all zero-waste outcomes."
+  },
+  "axis_semantics": {
+    "x": {
+      "label": "STOCK LEVEL",
+      "low": "No stock (0.0)",
+      "high": "Max stock (1.0)"
+    },
+    "y": {
+      "label": "EXPIRY SAFETY",
+      "low": "Expired / at expiry (0.0)",
+      "high": "Max remaining shelf life (1.0)"
+    },
+    "z": {
+      "label": "WASTE LEVEL",
+      "low": "No waste (0.0)",
+      "high": "Max waste (1.0)"
+    }
+  },
+  "missing_data_policy": "Individual expiry values for Products A-E in Episode 499 are not provided in the research data. Markers are placed on the auxiliary EXPIRY N/A reference rail (Y = -0.14) with full-depth uncertainty guides spanning Y = [0.0, 1.0], rather than fabricated coordinates.",
+  "products": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "stock": 7.46,
+      "expiry_days": null,
+      "waste": 0.0,
+      "discounted_25": null,
+      "discounted_50": null,
+      "discounted_75": null,
+      "expired": null,
+      "donated": null,
+      "color": [0.122, 0.416, 0.647, 1.0],
+      "color_hex": "#1F6AA5",
+      "notes": "Actual final-episode stock reported. Final-episode waste = 0. Expiry not available in research data."
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "stock": 12.80,
+      "expiry_days": null,
+      "waste": 0.0,
+      "discounted_25": null,
+      "discounted_50": null,
+      "discounted_75": null,
+      "expired": null,
+      "donated": null,
+      "color": [0.851, 0.373, 0.008, 1.0],
+      "color_hex": "#D95F02",
+      "notes": "Highest reported stock (12.80 units). Final-episode waste = 0. Expiry not available in research data."
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "stock": 2.87,
+      "expiry_days": null,
+      "waste": 0.0,
+      "discounted_25": 5.0,
+      "discounted_50": null,
+      "discounted_75": null,
+      "expired": null,
+      "donated": null,
+      "color": [0.106, 0.620, 0.467, 1.0],
+      "color_hex": "#1B9E77",
+      "notes": "2.87 units present + 5 additional units discounted at 25%. Final-episode waste = 0. Expiry not available in research data."
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "stock": 10.23,
+      "expiry_days": null,
+      "waste": 0.0,
+      "discounted_25": null,
+      "discounted_50": null,
+      "discounted_75": null,
+      "expired": null,
+      "donated": null,
+      "color": [0.459, 0.439, 0.702, 1.0],
+      "color_hex": "#7570B3",
+      "notes": "Actual final-episode stock reported. Final-episode waste = 0. Expiry not available in research data."
+    },
+    {
+      "id": "E",
+      "name": "Product E",
+      "stock": 6.79,
+      "expiry_days": null,
+      "waste": 0.0,
+      "discounted_25": null,
+      "discounted_50": null,
+      "discounted_75": null,
+      "expired": null,
+      "donated": null,
+      "color": [0.773, 0.227, 0.369, 1.0],
+      "color_hex": "#C53A5E",
+      "notes": "Actual final-episode stock reported. Final-episode waste = 0. Expiry not available in research data."
+    }
+  ],
+  "figure_3_categories": [
+    "Present",
+    "Expired",
+    "Discount 25%",
+    "Discount 50%",
+    "Discount 75%",
+    "Donated",
+    "Wasted"
+  ]
+}

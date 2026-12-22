@@ -1,0 +1,95 @@
+{
+  "mode_id": "demo",
+  "mode_label": "MODE B - DEMONSTRATION DATA (SIMULATED)",
+  "data_source": "SIMULATED / DEMONSTRATION DATA - Illustrative Only (NOT Research Results)",
+  "is_simulated": true,
+  "disclaimer": "All values in this file are synthetic illustrative examples created solely to demonstrate the full 3D coordinate space of the Waste Cube. They do NOT come from Nigam et al.'s experiments.",
+  "normalization": {
+    "stock_max": 15.0,
+    "stock_unit": "units",
+    "expiry_max": 14.0,
+    "expiry_unit": "days",
+    "waste_max": 10.0,
+    "waste_unit": "units",
+    "note": "Matches Mode A configurable normalization maxima so visual positions are directly comparable on the same [0, 1]^3 unit cube."
+  },
+  "axis_semantics": {
+    "x": {
+      "label": "STOCK LEVEL",
+      "low": "No stock (0.0)",
+      "high": "Max stock (1.0)"
+    },
+    "y": {
+      "label": "EXPIRY SAFETY",
+      "low": "Expired / at expiry (0.0)",
+      "high": "Max remaining shelf life (1.0)"
+    },
+    "z": {
+      "label": "WASTE LEVEL",
+      "low": "No waste (0.0)",
+      "high": "Max waste (1.0)"
+    }
+  },
+  "products": [
+    {
+      "id": "A",
+      "name": "Product A",
+      "stock": 11.50,
+      "expiry_days": 11.5,
+      "waste": 0.80,
+      "discounted_25": 0.0,
+      "color": [0.122, 0.416, 0.647, 1.0],
+      "color_hex": "#1F6AA5",
+      "state_tag": "Healthy Stock",
+      "notes": "[SIMULATED] High stock, fresh remaining shelf life, very low waste."
+    },
+    {
+      "id": "B",
+      "name": "Product B",
+      "stock": 13.20,
+      "expiry_days": 2.5,
+      "waste": 7.40,
+      "discounted_25": 4.0,
+      "color": [0.851, 0.373, 0.008, 1.0],
+      "color_hex": "#D95F02",
+      "state_tag": "Critical Overstock",
+      "notes": "[SIMULATED] High stock, near expiry, high waste risk."
+    },
+    {
+      "id": "C",
+      "name": "Product C",
+      "stock": 3.20,
+      "expiry_days": 4.0,
+      "waste": 5.10,
+      "discounted_25": 5.0,
+      "color": [0.106, 0.620, 0.467, 1.0],
+      "color_hex": "#1B9E77",
+      "state_tag": "At-Risk Low Stock",
+      "notes": "[SIMULATED] Low stock, short remaining shelf life, moderate-high waste."
+    },
+    {
+      "id": "D",
+      "name": "Product D",
+      "stock": 9.60,
+      "expiry_days": 8.5,
+      "waste": 2.60,
+      "discounted_25": 1.0,
+      "color": [0.459, 0.439, 0.702, 1.0],
+      "color_hex": "#7570B3",
+      "state_tag": "Moderate Watch",
+      "notes": "[SIMULATED] Mid-high stock, moderate shelf life, low-moderate waste."
+    },
+    {
+      "id": "E",
+      "name": "Product E",
+      "stock": 4.50,
+      "expiry_days": 12.6,
+      "waste": 1.20,
+      "discounted_25": 0.0,
+      "color": [0.773, 0.227, 0.369, 1.0],
+      "color_hex": "#C53A5E",
+      "state_tag": "Safe Low Stock",
+      "notes": "[SIMULATED] Low stock, long shelf life, low waste."
+    }
+  ]
+}
